@@ -1,0 +1,59 @@
+timezone: Asia/Kolkata
+start_date: "2019-01-01"
+station_count: 12
+
+cpcb:
+  station_feed: https://airquality.cpcb.gov.in/caaqms/iit_rss_feed_with_coordinates
+  file_path: https://airquality.cpcb.gov.in/caaqms-common/dataRepository/file-path
+  download_link: https://airquality.cpcb.gov.in/caaqms-common/dataRepository/get-download-link
+  download_file: https://airquality.cpcb.gov.in/caaqms-common/dataRepository/download-excel-fileEnc
+  frequency: 1H
+  data_type: raw
+  # Long-running Delhi monitors. The final 12 are chosen after the coverage count.
+  candidate_station_ids:
+    - site_117
+    - site_301
+    - site_124
+    - site_125
+    - site_122
+    - site_118
+    - site_114
+    - site_113
+    - site_119
+    - site_115
+    - site_103
+    - site_108
+    - site_109
+    - site_105
+    - site_106
+    - site_1422
+
+openmeteo:
+  archive_url: https://archive-api.open-meteo.com/v1/archive
+  hourly:
+    - temperature_2m
+    - relative_humidity_2m
+    - precipitation
+    - rain
+    - wind_speed_10m
+    - wind_direction_10m
+    - wind_gusts_10m
+    - surface_pressure
+    - cloud_cover
+
+firms:
+  yearly_url: https://firms.modaps.eosdis.nasa.gov/data/country/{product}/{year}/{product}_{year}_India.csv
+  yearly_products:
+    - viirs-snpp
+    - viirs-jpss1
+  yearly_start: 2019
+  yearly_end: 2025
+  recent_urls:
+    - https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv
+    - https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv
+  # Analysis window for Punjab, Haryana and Delhi. Raw India files stay unchanged.
+  bbox:
+    west: 73.8
+    south: 27.6
+    east: 77.9
+    north: 32.6
