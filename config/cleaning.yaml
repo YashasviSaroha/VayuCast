@@ -1,0 +1,27 @@
+timezone: Asia/Kolkata
+start: "2019-01-01 00:00"
+end: "2026-12-29 23:00"
+
+# Flag and set to missing. High Diwali and winter values are kept.
+negative_below: 0.0
+invalid_zero: true
+impossible_above: 1000.0
+
+# Exact same PM2.5 for this many consecutive hours is treated as a stuck sensor.
+# 12 hours keeps shorter integer plateaus, including Diwali nights at stations
+# that often report whole numbers.
+stuck_hours: 12
+
+# Fill only gaps of this length, and only from the last valid past hour.
+short_gap_hours: 3
+
+# Descriptive fire analysis uses complete yearly FIRMS files only.
+fire_start: "2019-01-01"
+fire_end: "2025-12-31"
+vegetation_fire_type: 0
+exclude_low_confidence: true
+
+# Citywide hourly means need this many cleaned station values.
+min_stations_for_city_mean: 6
+
+seed: 42
