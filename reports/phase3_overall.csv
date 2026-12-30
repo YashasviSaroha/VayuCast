@@ -1,0 +1,4 @@
+horizon_hours,n,persistence_mae,persistence_rmse,same_hour_7day_mae,same_hour_7day_rmse,same_hour_7day_skill
+24,564199,37.927,64.183,37.497,60.615,0.0113
+48,561552,44.587,73.59,39.904,64.118,0.105
+72,560158,47.393,77.404,41.447,66.195,0.1255

@@ -1,0 +1,17 @@
+timezone: Asia/Kolkata
+
+# 2019 is history for the 7-day baseline. Phase 3 scores only the development window.
+history_start: "2019-01-01 00:00"
+development_origin_start: "2020-01-01 00:00"
+# Last origin that keeps a 72-hour target inside 2025.
+development_origin_end: "2025-12-28 23:00"
+
+# Final holdout. Phase 3 does not score these hours.
+# The loaded CPCB window ends on 2026-12-29, so this year stops two days early.
+test_start: "2026-01-01 00:00"
+test_end: "2026-12-29 23:00"
+
+horizons_hours: [24, 48, 72]
+same_hour_days: 7
+same_hour_min_count: 5
+seed: 42

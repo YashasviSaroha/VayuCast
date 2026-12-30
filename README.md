@@ -35,3 +35,14 @@ Open-Meteo archive weather is reanalysis. It is not the forecast that was availa
 Cleaning flags negative values, exact zeros, values above 1000 µg/m³, and exact repeats of 12 hours or more. Diwali and winter spikes are kept. Gaps of at most 3 hours are filled from the previous valid hour only. Longer gaps stay missing.
 
 Phase 2 tables are in `reports/`. The cleaned hourly file is written to `data/processed/` and is not committed. Weather and fire comparisons in this phase are descriptive. Archive weather is still reanalysis, and 2026 yearly FIRMS files were not available.
+
+## Phase 3
+
+```powershell
+.\.venv\Scripts\python.exe scripts\run_phase3.py
+.\.venv\Scripts\python.exe -m pytest
+```
+
+Baselines use cleaned PM2.5 only. Persistence repeats the value at the forecast origin. The same-hour 7-day average uses the origin hour and the same clock hour on the previous 6 days, and needs at least 5 of those 7 values.
+
+Phase 3 scores origins from 2020-01-01 through 2025-12-28. Targets stay before 2026-01-01. The 2026 holdout in `config/split.yaml` is not scored.
