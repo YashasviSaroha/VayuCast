@@ -46,3 +46,15 @@ Phase 2 tables are in `reports/`. The cleaned hourly file is written to `data/pr
 Baselines use cleaned PM2.5 only. Persistence repeats the value at the forecast origin. The same-hour 7-day average uses the origin hour and the same clock hour on the previous 6 days, and needs at least 5 of those 7 values.
 
 Phase 3 scores origins from 2020-01-01 through 2025-12-28. Targets stay before 2026-01-01. The 2026 holdout in `config/split.yaml` is not scored.
+
+## Phase 4
+
+```powershell
+.\.venv\Scripts\python.exe scripts\download_phase4_forecast_weather.py
+.\.venv\Scripts\python.exe scripts\run_phase4.py
+.\.venv\Scripts\python.exe -m pytest
+```
+
+Features use only values available at the forecast origin. PM2.5 lags, rolling statistics and neighbour values stop at the origin hour. Fire counts use detections at or before the origin. Target-time weather comes from the Open-Meteo Previous Runs API: `previous_day1`, `previous_day2` and `previous_day3` for the 24, 48 and 72 hour horizons. Archive weather is used only at the origin hour.
+
+The feature table is written to `data/processed/features_hourly.csv.gz` and is not committed.
