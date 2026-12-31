@@ -5,6 +5,7 @@ __pycache__/
 data/raw/
 data/interim/
 data/processed/
+data/live/
 models/
 catboost_info/
 *.pyc

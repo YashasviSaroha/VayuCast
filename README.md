@@ -90,3 +90,26 @@ Quantile models predict the 10%, 50% and 90% PM2.5 levels for each horizon. They
 The Phase 5 ensemble is retrained on development origins only, using the frozen tuned parameters. It is then scored once on 2026 origins. Target-time weather is the previous-run forecast from 1, 2 or 3 days earlier. Observed weather at the target hour is not used.
 
 Severe pollution is hourly cleaned PM2.5 of at least 250 µg/m³, the CPCB Severe breakpoint. CPCB AQI uses a 24-hour average; this score uses the hourly value. SHAP values come from the native LightGBM, XGBoost and CatBoost TreeSHAP outputs. Ablation retrains the same frozen models after dropping one feature group.
+
+## Phase 8
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe scripts\train_deploy_models.py
+.\.venv\Scripts\python.exe scripts\run_forecast_job.py
+.\.venv\Scripts\python.exe -m streamlit run dashboard\app.py
+.\.venv\Scripts\python.exe -m pytest
+```
+
+The forecast job refreshes the current CPCB hourly files, Open-Meteo forecast weather and the public FIRMS 7-day files. It saves `data/live/latest_forecasts.csv`. Target-time weather is the current Open-Meteo forecast, not observed weather at the future hour.
+
+The dashboard shows the station map, 24/48/72 hour forecasts with 80% ranges, CPCB PM2.5 bands, past forecasts against later actuals, and a warning when the newest PM2.5 hour is more than 3 hours old.
+
+Docker:
+
+```powershell
+docker build -t vayucast .
+docker run --rm -p 8501:8501 -v ${PWD}/data:/app/data -v ${PWD}/models:/app/models vayucast
+```
+
+GitHub Actions runs `pytest` on push and pull request. Run the forecast job on a schedule with Windows Task Scheduler or another hourly timer.

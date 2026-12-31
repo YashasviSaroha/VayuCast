@@ -1,0 +1,31 @@
+seed: 42
+timezone: Asia/Kolkata
+
+# Warn when the newest cleaned PM2.5 hour is older than this.
+stale_hours: 3
+
+# CPCB National AQI PM2.5 breakpoints, applied to hourly values on the dashboard.
+# Official AQI uses a 24-hour average.
+aqi_bands:
+  - name: Good
+    max_pm25: 30
+  - name: Satisfactory
+    max_pm25: 60
+  - name: Moderate
+    max_pm25: 90
+  - name: Poor
+    max_pm25: 120
+  - name: Very Poor
+    max_pm25: 250
+  - name: Severe
+    max_pm25: null
+
+openmeteo_forecast_url: https://api.open-meteo.com/v1/forecast
+past_days: 3
+forecast_days: 4
+
+# Phase 6 conformal adjustments measured on 2024.
+conformal_adjustment:
+  24: 0.704
+  48: 0.939
+  72: 1.836
