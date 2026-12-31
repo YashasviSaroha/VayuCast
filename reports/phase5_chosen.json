@@ -1,0 +1,137 @@
+{
+  "24": {
+    "best_modes": {
+      "lightgbm": "log",
+      "xgboost": "log",
+      "catboost": "log"
+    },
+    "tuned": {
+      "lightgbm": {
+        "mode": "log",
+        "params": {
+          "n_estimators": 443,
+          "learning_rate": 0.04534717113185624,
+          "num_leaves": 19,
+          "min_child_samples": 77,
+          "subsample": 0.9896896099223678,
+          "colsample_bytree": 0.9425192044349383,
+          "early_stopping_rounds": 40
+        }
+      },
+      "xgboost": {
+        "mode": "log",
+        "params": {
+          "n_estimators": 533,
+          "learning_rate": 0.04911051996104485,
+          "max_depth": 4,
+          "min_child_weight": 2.283831568974037,
+          "subsample": 0.7912726728878613,
+          "colsample_bytree": 0.8574269294896714,
+          "early_stopping_rounds": 40
+        }
+      },
+      "catboost": {
+        "mode": "log",
+        "params": {
+          "iterations": 533,
+          "learning_rate": 0.04911051996104485,
+          "depth": 4,
+          "l2_leaf_reg": 2.283831568974037,
+          "early_stopping_rounds": 40
+        }
+      }
+    },
+    "lightgbm_mean_mae": 32.687200000000004,
+    "ensemble_mean_mae": 32.4924
+  },
+  "48": {
+    "best_modes": {
+      "lightgbm": "log",
+      "xgboost": "log",
+      "catboost": "log"
+    },
+    "tuned": {
+      "lightgbm": {
+        "mode": "log",
+        "params": {
+          "n_estimators": 533,
+          "learning_rate": 0.04911051996104485,
+          "num_leaves": 24,
+          "min_child_samples": 31,
+          "subsample": 0.7912726728878613,
+          "colsample_bytree": 0.8574269294896714,
+          "early_stopping_rounds": 40
+        }
+      },
+      "xgboost": {
+        "mode": "log",
+        "params": {
+          "n_estimators": 533,
+          "learning_rate": 0.04911051996104485,
+          "max_depth": 4,
+          "min_child_weight": 2.283831568974037,
+          "subsample": 0.7912726728878613,
+          "colsample_bytree": 0.8574269294896714,
+          "early_stopping_rounds": 40
+        }
+      },
+      "catboost": {
+        "mode": "log",
+        "params": {
+          "iterations": 533,
+          "learning_rate": 0.04911051996104485,
+          "depth": 4,
+          "l2_leaf_reg": 2.283831568974037,
+          "early_stopping_rounds": 40
+        }
+      }
+    },
+    "lightgbm_mean_mae": 37.126999999999995,
+    "ensemble_mean_mae": 36.655800000000006
+  },
+  "72": {
+    "best_modes": {
+      "lightgbm": "log",
+      "xgboost": "log",
+      "catboost": "direct"
+    },
+    "tuned": {
+      "lightgbm": {
+        "mode": "log",
+        "params": {
+          "n_estimators": 213,
+          "learning_rate": 0.11183883618709038,
+          "num_leaves": 28,
+          "min_child_samples": 60,
+          "subsample": 0.7935133228268233,
+          "colsample_bytree": 0.8560204063533432,
+          "early_stopping_rounds": 40
+        }
+      },
+      "xgboost": {
+        "mode": "log",
+        "params": {
+          "n_estimators": 533,
+          "learning_rate": 0.04911051996104485,
+          "max_depth": 4,
+          "min_child_weight": 2.283831568974037,
+          "subsample": 0.7912726728878613,
+          "colsample_bytree": 0.8574269294896714,
+          "early_stopping_rounds": 40
+        }
+      },
+      "catboost": {
+        "mode": "direct",
+        "params": {
+          "iterations": 437,
+          "learning_rate": 0.034180537144799794,
+          "depth": 7,
+          "l2_leaf_reg": 2.193668865811041,
+          "early_stopping_rounds": 40
+        }
+      }
+    },
+    "lightgbm_mean_mae": 38.9248,
+    "ensemble_mean_mae": 38.03359999999999
+  }
+}

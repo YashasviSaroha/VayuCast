@@ -1,0 +1,8 @@
+{
+  "selected_model": "ensemble",
+  "reason": "The average of tuned LightGBM, XGBoost and CatBoost has lower mean validation MAE than LightGBM at 24, 48 and 72 hours.",
+  "dropped_models": ["lstm", "tcn"],
+  "drop_reason": "LSTM and TCN have higher mean validation MAE than LightGBM at every horizon.",
+  "validation": "expanding yearly folds 2021-2025",
+  "holdout_scored": false
+}

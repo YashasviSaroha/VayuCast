@@ -58,3 +58,15 @@ Phase 3 scores origins from 2020-01-01 through 2025-12-28. Targets stay before 2
 Features use only values available at the forecast origin. PM2.5 lags, rolling statistics and neighbour values stop at the origin hour. Fire counts use detections at or before the origin. Target-time weather comes from the Open-Meteo Previous Runs API: `previous_day1`, `previous_day2` and `previous_day3` for the 24, 48 and 72 hour horizons. Archive weather is used only at the origin hour.
 
 The feature table is written to `data/processed/features_hourly.csv.gz` and is not committed.
+
+## Phase 5
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe scripts\run_phase5.py
+.\.venv\Scripts\python.exe -m pytest
+```
+
+Models are trained separately for 24, 48 and 72 hours. Validation uses expanding windows: each fold trains on earlier years and scores the next year. The 2026 holdout is not used. Ridge, LightGBM, XGBoost and CatBoost are compared on direct PM2.5, log PM2.5 and the change from persistence. Tree models are tuned with Optuna on those same folds. LSTM and TCN models are kept only if they clearly beat LightGBM.
+
+Phase 5 scores are development validation scores. They are not final test scores.
