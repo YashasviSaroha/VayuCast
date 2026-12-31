@@ -70,3 +70,12 @@ The feature table is written to `data/processed/features_hourly.csv.gz` and is n
 Models are trained separately for 24, 48 and 72 hours. Validation uses expanding windows: each fold trains on earlier years and scores the next year. The 2026 holdout is not used. Ridge, LightGBM, XGBoost and CatBoost are compared on direct PM2.5, log PM2.5 and the change from persistence. Tree models are tuned with Optuna on those same folds. LSTM and TCN models are kept only if they clearly beat LightGBM.
 
 Phase 5 scores are development validation scores. They are not final test scores.
+
+## Phase 6
+
+```powershell
+.\.venv\Scripts\python.exe scripts\run_phase6.py
+.\.venv\Scripts\python.exe -m pytest
+```
+
+Quantile models predict the 10%, 50% and 90% PM2.5 levels for each horizon. They are trained through 2023. Conformal calibration uses 2024 only. Coverage and interval width are measured on 2025. The 2026 holdout is not used.

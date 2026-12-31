@@ -1,0 +1,10 @@
+seed: 42
+
+# Train on earlier development years. Calibrate on the next year.
+# Coverage is measured on 2025. The 2026 holdout is not used.
+train_end_year: 2023
+calibration_year: 2024
+evaluation_year: 2025
+
+quantiles: [0.1, 0.5, 0.9]
+interval_level: 0.8
