@@ -1,0 +1,8 @@
+seed: 42
+
+# CPCB National AQI Severe breakpoint for PM2.5 is 250+ µg/m³ on a 24-hour average.
+# Phase 7 applies that concentration to hourly cleaned PM2.5 and says so in the report.
+severe_pm25: 250.0
+
+shap_sample_size: 1500
+shap_top_features: 15

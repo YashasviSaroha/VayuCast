@@ -41,10 +41,10 @@ def _early_stop_split(train: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     return fit, stop
 
 
-def fit_lightgbm(train: pd.DataFrame, mode: str, params: dict, seed: int):
+def fit_lightgbm(train: pd.DataFrame, mode: str, params: dict, seed: int, columns: list[str] | None = None):
     import lightgbm as lgb
 
-    columns = model_feature_columns()
+    columns = model_feature_columns() if columns is None else list(columns)
     fit, stop = _early_stop_split(train)
     fit_params = {key: value for key, value in params.items() if key != "early_stopping_rounds"}
     model = lgb.LGBMRegressor(
@@ -62,10 +62,10 @@ def fit_lightgbm(train: pd.DataFrame, mode: str, params: dict, seed: int):
     return {"model": model, "mode": mode, "columns": columns}
 
 
-def fit_xgboost(train: pd.DataFrame, mode: str, params: dict, seed: int):
+def fit_xgboost(train: pd.DataFrame, mode: str, params: dict, seed: int, columns: list[str] | None = None):
     from xgboost import XGBRegressor
 
-    columns = model_feature_columns()
+    columns = model_feature_columns() if columns is None else list(columns)
     fit, stop = _early_stop_split(train)
     model = XGBRegressor(
         random_state=seed,
@@ -83,10 +83,10 @@ def fit_xgboost(train: pd.DataFrame, mode: str, params: dict, seed: int):
     return {"model": model, "mode": mode, "columns": columns}
 
 
-def fit_catboost(train: pd.DataFrame, mode: str, params: dict, seed: int):
+def fit_catboost(train: pd.DataFrame, mode: str, params: dict, seed: int, columns: list[str] | None = None):
     from catboost import CatBoostRegressor
 
-    columns = model_feature_columns()
+    columns = model_feature_columns() if columns is None else list(columns)
     fit, stop = _early_stop_split(train)
     model = CatBoostRegressor(
         random_seed=seed,

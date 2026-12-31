@@ -79,3 +79,14 @@ Phase 5 scores are development validation scores. They are not final test scores
 ```
 
 Quantile models predict the 10%, 50% and 90% PM2.5 levels for each horizon. They are trained through 2023. Conformal calibration uses 2024 only. Coverage and interval width are measured on 2025. The 2026 holdout is not used.
+
+## Phase 7
+
+```powershell
+.\.venv\Scripts\python.exe scripts\run_phase7.py
+.\.venv\Scripts\python.exe -m pytest
+```
+
+The Phase 5 ensemble is retrained on development origins only, using the frozen tuned parameters. It is then scored once on 2026 origins. Target-time weather is the previous-run forecast from 1, 2 or 3 days earlier. Observed weather at the target hour is not used.
+
+Severe pollution is hourly cleaned PM2.5 of at least 250 µg/m³, the CPCB Severe breakpoint. CPCB AQI uses a 24-hour average; this score uses the hourly value. SHAP values come from the native LightGBM, XGBoost and CatBoost TreeSHAP outputs. Ablation retrains the same frozen models after dropping one feature group.

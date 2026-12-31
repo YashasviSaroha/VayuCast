@@ -1,0 +1,4 @@
+horizon_hours,n,fc_temp_present,fc_temp_missing_percent,fire_year_complete_mean,origins_with_72h_fire
+24,94991,94991,0.0,0.0,526
+48,94146,94146,0.0,0.0,531
+72,93874,93874,0.0,0.0,534

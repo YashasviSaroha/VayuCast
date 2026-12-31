@@ -1,0 +1,37 @@
+horizon_hours,station_name,station_id,n,mae,rmse,bias,persistence_mae,skill
+24,"CRRI Mathura Road, Delhi - IITM",site_103,8268,24.965,40.159,-9.014,30.53,0.1823
+24,"North Campus, DU, Delhi - IITM",site_105,8270,31.65,55.314,-15.857,37.136,0.1477
+24,"Aya Nagar, Delhi - IITM",site_108,7950,24.563,40.899,-11.688,29.706,0.1731
+24,"IMD Lodhi Road, Delhi - IITM",site_109,8348,19.766,32.123,-5.473,24.645,0.1979
+24,"Shadipur, Delhi - CPCB",site_113,7979,23.677,39.884,-7.364,28.836,0.1789
+24,"IHBAS, Dilshad Garden, Delhi - CPCB",site_114,8044,23.086,40.449,-7.766,28.831,0.1993
+24,"NSIT Dwarka, Delhi - CPCB",site_115,6723,22.39,41.785,-4.118,26.886,0.1673
+24,"ITO, Delhi - CPCB",site_117,7608,27.967,54.689,-12.201,33.817,0.173
+24,"Mandir Marg, Delhi - DPCC",site_122,7356,28.692,44.516,-9.806,32.909,0.1281
+24,"R K Puram, Delhi - DPCC",site_124,8091,32.405,53.874,-15.472,38.372,0.1555
+24,"Punjabi Bagh, Delhi - DPCC",site_125,8056,34.665,56.936,-15.109,42.089,0.1764
+24,"Dwarka-Sector 8, Delhi - DPCC",site_1422,8298,27.82,45.026,-11.121,33.524,0.1702
+48,"CRRI Mathura Road, Delhi - IITM",site_103,8238,26.228,41.216,-6.52,35.594,0.2631
+48,"North Campus, DU, Delhi - IITM",site_105,8226,34.106,58.098,-14.548,45.156,0.2447
+48,"Aya Nagar, Delhi - IITM",site_108,7877,25.91,42.984,-10.619,34.759,0.2546
+48,"IMD Lodhi Road, Delhi - IITM",site_109,8296,21.293,33.831,-4.133,28.409,0.2505
+48,"Shadipur, Delhi - CPCB",site_113,7906,26.274,41.632,-4.793,33.332,0.2118
+48,"IHBAS, Dilshad Garden, Delhi - CPCB",site_114,8007,24.849,42.176,-6.142,33.515,0.2586
+48,"NSIT Dwarka, Delhi - CPCB",site_115,6549,24.473,42.411,-0.159,29.716,0.1764
+48,"ITO, Delhi - CPCB",site_117,7491,29.462,56.555,-10.76,38.936,0.2433
+48,"Mandir Marg, Delhi - DPCC",site_122,7271,31.477,48.131,-7.581,38.664,0.1859
+48,"R K Puram, Delhi - DPCC",site_124,8043,34.429,56.519,-14.314,44.674,0.2293
+48,"Punjabi Bagh, Delhi - DPCC",site_125,7987,35.814,58.783,-12.537,48.055,0.2547
+48,"Dwarka-Sector 8, Delhi - DPCC",site_1422,8255,30.057,47.966,-9.499,39.604,0.2411
+72,"CRRI Mathura Road, Delhi - IITM",site_103,8210,28.099,44.344,-4.416,38.993,0.2794
+72,"North Campus, DU, Delhi - IITM",site_105,8214,35.437,60.71,-12.594,47.985,0.2615
+72,"Aya Nagar, Delhi - IITM",site_108,7840,26.951,44.165,-7.803,36.386,0.2593
+72,"IMD Lodhi Road, Delhi - IITM",site_109,8277,22.693,35.237,0.833,29.853,0.2398
+72,"Shadipur, Delhi - CPCB",site_113,7928,28.048,43.412,-1.754,36.344,0.2283
+72,"IHBAS, Dilshad Garden, Delhi - CPCB",site_114,8006,26.43,43.619,-3.672,36.303,0.272
+72,"NSIT Dwarka, Delhi - CPCB",site_115,6487,26.301,44.712,3.585,31.209,0.1573
+72,"ITO, Delhi - CPCB",site_117,7439,30.809,59.102,-8.889,41.302,0.254
+72,"Mandir Marg, Delhi - DPCC",site_122,7234,33.285,50.009,-4.117,40.633,0.1808
+72,"R K Puram, Delhi - DPCC",site_124,8013,36.267,59.443,-12.958,47.884,0.2426
+72,"Punjabi Bagh, Delhi - DPCC",site_125,7977,37.631,62.274,-12.46,49.85,0.2451
+72,"Dwarka-Sector 8, Delhi - DPCC",site_1422,8249,31.618,49.658,-6.336,41.44,0.237

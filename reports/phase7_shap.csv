@@ -1,0 +1,703 @@
+horizon_hours,model,mode,output_space,feature,mean_abs_shap,sample_n
+24,lightgbm,log,log1p PM2.5,pm25_lag_0,0.143687,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_1,0.057767,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_3,0.005039,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_6,0.0,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_12,0.001246,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_24,0.015533,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_48,0.001941,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_72,4.5e-05,1500
+24,lightgbm,log,log1p PM2.5,pm25_lag_168,0.011358,1500
+24,lightgbm,log,log1p PM2.5,pm25_roll_mean_24,0.030179,1500
+24,lightgbm,log,log1p PM2.5,pm25_roll_std_24,3e-05,1500
+24,lightgbm,log,log1p PM2.5,pm25_roll_mean_72,0.000561,1500
+24,lightgbm,log,log1p PM2.5,pm25_roll_std_72,0.001393,1500
+24,lightgbm,log,log1p PM2.5,pm25_roll_mean_168,0.002986,1500
+24,lightgbm,log,log1p PM2.5,pm25_roll_std_168,0.000302,1500
+24,lightgbm,log,log1p PM2.5,pm25_same_hour_7day,0.258419,1500
+24,lightgbm,log,log1p PM2.5,neighbour_pm25_mean,0.002307,1500
+24,lightgbm,log,log1p PM2.5,neighbour_pm25_nearest,0.005136,1500
+24,lightgbm,log,log1p PM2.5,hour_sin,0.005898,1500
+24,lightgbm,log,log1p PM2.5,hour_cos,0.012346,1500
+24,lightgbm,log,log1p PM2.5,dow_sin,0.000702,1500
+24,lightgbm,log,log1p PM2.5,dow_cos,0.005186,1500
+24,lightgbm,log,log1p PM2.5,doy_sin,0.026348,1500
+24,lightgbm,log,log1p PM2.5,doy_cos,0.014527,1500
+24,lightgbm,log,log1p PM2.5,is_weekend,0.0,1500
+24,lightgbm,log,log1p PM2.5,origin_diwali_window,0.000956,1500
+24,lightgbm,log,log1p PM2.5,target_month,0.001008,1500
+24,lightgbm,log,log1p PM2.5,target_diwali_window,0.000201,1500
+24,lightgbm,log,log1p PM2.5,wx_temp,0.012533,1500
+24,lightgbm,log,log1p PM2.5,wx_rh,0.000494,1500
+24,lightgbm,log,log1p PM2.5,wx_rain,0.000325,1500
+24,lightgbm,log,log1p PM2.5,wx_precip,0.0,1500
+24,lightgbm,log,log1p PM2.5,wx_wind_speed,0.005552,1500
+24,lightgbm,log,log1p PM2.5,wx_wind_dir,0.006739,1500
+24,lightgbm,log,log1p PM2.5,wx_gust,0.010944,1500
+24,lightgbm,log,log1p PM2.5,wx_pressure,0.033946,1500
+24,lightgbm,log,log1p PM2.5,wx_cloud,0.01883,1500
+24,lightgbm,log,log1p PM2.5,wx_wind_u,0.022842,1500
+24,lightgbm,log,log1p PM2.5,wx_wind_v,0.001224,1500
+24,lightgbm,log,log1p PM2.5,wx_rain_24h,0.037134,1500
+24,lightgbm,log,log1p PM2.5,wx_wind_speed_mean_24h,0.009791,1500
+24,lightgbm,log,log1p PM2.5,fc_temp,0.017734,1500
+24,lightgbm,log,log1p PM2.5,fc_rh,0.00193,1500
+24,lightgbm,log,log1p PM2.5,fc_precip,0.001697,1500
+24,lightgbm,log,log1p PM2.5,fc_rain,0.000129,1500
+24,lightgbm,log,log1p PM2.5,fc_wind_speed,0.042291,1500
+24,lightgbm,log,log1p PM2.5,fc_wind_dir,0.002035,1500
+24,lightgbm,log,log1p PM2.5,fc_gust,0.031687,1500
+24,lightgbm,log,log1p PM2.5,fc_pressure,0.001378,1500
+24,lightgbm,log,log1p PM2.5,fc_cloud,0.001357,1500
+24,lightgbm,log,log1p PM2.5,fc_wind_u,0.010418,1500
+24,lightgbm,log,log1p PM2.5,fc_wind_v,0.000394,1500
+24,lightgbm,log,log1p PM2.5,fire_punjab_count_24h,0.014099,1500
+24,lightgbm,log,log1p PM2.5,fire_punjab_frp_24h,0.006008,1500
+24,lightgbm,log,log1p PM2.5,fire_haryana_count_24h,0.006662,1500
+24,lightgbm,log,log1p PM2.5,fire_haryana_frp_24h,0.018717,1500
+24,lightgbm,log,log1p PM2.5,fire_punjab_count_72h,0.00576,1500
+24,lightgbm,log,log1p PM2.5,fire_punjab_frp_72h,0.003825,1500
+24,lightgbm,log,log1p PM2.5,fire_haryana_count_72h,0.004749,1500
+24,lightgbm,log,log1p PM2.5,fire_haryana_frp_72h,0.00548,1500
+24,lightgbm,log,log1p PM2.5,upwind_nw,0.0,1500
+24,lightgbm,log,log1p PM2.5,upwind_fire_count_24h,0.00179,1500
+24,lightgbm,log,log1p PM2.5,upwind_fire_frp_24h,0.00213,1500
+24,lightgbm,log,log1p PM2.5,upwind_fire_count_72h,0.000552,1500
+24,lightgbm,log,log1p PM2.5,upwind_fire_frp_72h,0.000185,1500
+24,lightgbm,log,log1p PM2.5,fire_year_complete,0.0,1500
+24,lightgbm,log,log1p PM2.5,station_site_103,0.00088,1500
+24,lightgbm,log,log1p PM2.5,station_site_105,0.000183,1500
+24,lightgbm,log,log1p PM2.5,station_site_108,0.004611,1500
+24,lightgbm,log,log1p PM2.5,station_site_109,0.007628,1500
+24,lightgbm,log,log1p PM2.5,station_site_113,0.000242,1500
+24,lightgbm,log,log1p PM2.5,station_site_114,0.001721,1500
+24,lightgbm,log,log1p PM2.5,station_site_115,0.001822,1500
+24,lightgbm,log,log1p PM2.5,station_site_117,0.003204,1500
+24,lightgbm,log,log1p PM2.5,station_site_122,0.000258,1500
+24,lightgbm,log,log1p PM2.5,station_site_124,0.00174,1500
+24,lightgbm,log,log1p PM2.5,station_site_125,0.004346,1500
+24,lightgbm,log,log1p PM2.5,station_site_1422,0.000593,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_0,0.147153,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_1,0.05324,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_3,0.004032,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_6,0.00031,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_12,0.00113,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_24,0.012856,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_48,0.001753,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_72,0.00018,1500
+24,xgboost,log,log1p PM2.5,pm25_lag_168,0.011971,1500
+24,xgboost,log,log1p PM2.5,pm25_roll_mean_24,0.029407,1500
+24,xgboost,log,log1p PM2.5,pm25_roll_std_24,0.000132,1500
+24,xgboost,log,log1p PM2.5,pm25_roll_mean_72,0.00067,1500
+24,xgboost,log,log1p PM2.5,pm25_roll_std_72,0.004279,1500
+24,xgboost,log,log1p PM2.5,pm25_roll_mean_168,0.00662,1500
+24,xgboost,log,log1p PM2.5,pm25_roll_std_168,0.000821,1500
+24,xgboost,log,log1p PM2.5,pm25_same_hour_7day,0.255039,1500
+24,xgboost,log,log1p PM2.5,neighbour_pm25_mean,0.001849,1500
+24,xgboost,log,log1p PM2.5,neighbour_pm25_nearest,0.006143,1500
+24,xgboost,log,log1p PM2.5,hour_sin,0.008862,1500
+24,xgboost,log,log1p PM2.5,hour_cos,0.010155,1500
+24,xgboost,log,log1p PM2.5,dow_sin,0.001764,1500
+24,xgboost,log,log1p PM2.5,dow_cos,0.005329,1500
+24,xgboost,log,log1p PM2.5,doy_sin,0.023193,1500
+24,xgboost,log,log1p PM2.5,doy_cos,0.022826,1500
+24,xgboost,log,log1p PM2.5,is_weekend,0.0,1500
+24,xgboost,log,log1p PM2.5,origin_diwali_window,0.000861,1500
+24,xgboost,log,log1p PM2.5,target_month,0.002353,1500
+24,xgboost,log,log1p PM2.5,target_diwali_window,0.000247,1500
+24,xgboost,log,log1p PM2.5,wx_temp,0.01266,1500
+24,xgboost,log,log1p PM2.5,wx_rh,0.000534,1500
+24,xgboost,log,log1p PM2.5,wx_rain,0.000168,1500
+24,xgboost,log,log1p PM2.5,wx_precip,0.000323,1500
+24,xgboost,log,log1p PM2.5,wx_wind_speed,0.007335,1500
+24,xgboost,log,log1p PM2.5,wx_wind_dir,0.007665,1500
+24,xgboost,log,log1p PM2.5,wx_gust,0.011852,1500
+24,xgboost,log,log1p PM2.5,wx_pressure,0.034046,1500
+24,xgboost,log,log1p PM2.5,wx_cloud,0.021826,1500
+24,xgboost,log,log1p PM2.5,wx_wind_u,0.020791,1500
+24,xgboost,log,log1p PM2.5,wx_wind_v,0.001743,1500
+24,xgboost,log,log1p PM2.5,wx_rain_24h,0.03889,1500
+24,xgboost,log,log1p PM2.5,wx_wind_speed_mean_24h,0.014221,1500
+24,xgboost,log,log1p PM2.5,fc_temp,0.019087,1500
+24,xgboost,log,log1p PM2.5,fc_rh,0.001294,1500
+24,xgboost,log,log1p PM2.5,fc_precip,0.002092,1500
+24,xgboost,log,log1p PM2.5,fc_rain,4e-06,1500
+24,xgboost,log,log1p PM2.5,fc_wind_speed,0.045348,1500
+24,xgboost,log,log1p PM2.5,fc_wind_dir,0.000373,1500
+24,xgboost,log,log1p PM2.5,fc_gust,0.028713,1500
+24,xgboost,log,log1p PM2.5,fc_pressure,0.001883,1500
+24,xgboost,log,log1p PM2.5,fc_cloud,0.001529,1500
+24,xgboost,log,log1p PM2.5,fc_wind_u,0.008756,1500
+24,xgboost,log,log1p PM2.5,fc_wind_v,0.001031,1500
+24,xgboost,log,log1p PM2.5,fire_punjab_count_24h,0.019802,1500
+24,xgboost,log,log1p PM2.5,fire_punjab_frp_24h,0.002147,1500
+24,xgboost,log,log1p PM2.5,fire_haryana_count_24h,0.018112,1500
+24,xgboost,log,log1p PM2.5,fire_haryana_frp_24h,0.006675,1500
+24,xgboost,log,log1p PM2.5,fire_punjab_count_72h,0.003422,1500
+24,xgboost,log,log1p PM2.5,fire_punjab_frp_72h,0.005324,1500
+24,xgboost,log,log1p PM2.5,fire_haryana_count_72h,0.003779,1500
+24,xgboost,log,log1p PM2.5,fire_haryana_frp_72h,0.008824,1500
+24,xgboost,log,log1p PM2.5,upwind_nw,0.0,1500
+24,xgboost,log,log1p PM2.5,upwind_fire_count_24h,0.003447,1500
+24,xgboost,log,log1p PM2.5,upwind_fire_frp_24h,0.002991,1500
+24,xgboost,log,log1p PM2.5,upwind_fire_count_72h,0.000665,1500
+24,xgboost,log,log1p PM2.5,upwind_fire_frp_72h,0.000442,1500
+24,xgboost,log,log1p PM2.5,fire_year_complete,0.0,1500
+24,xgboost,log,log1p PM2.5,station_site_103,0.000712,1500
+24,xgboost,log,log1p PM2.5,station_site_105,3.2e-05,1500
+24,xgboost,log,log1p PM2.5,station_site_108,0.004494,1500
+24,xgboost,log,log1p PM2.5,station_site_109,0.007882,1500
+24,xgboost,log,log1p PM2.5,station_site_113,0.000255,1500
+24,xgboost,log,log1p PM2.5,station_site_114,0.001595,1500
+24,xgboost,log,log1p PM2.5,station_site_115,0.001747,1500
+24,xgboost,log,log1p PM2.5,station_site_117,0.002622,1500
+24,xgboost,log,log1p PM2.5,station_site_122,0.000261,1500
+24,xgboost,log,log1p PM2.5,station_site_124,0.001828,1500
+24,xgboost,log,log1p PM2.5,station_site_125,0.004206,1500
+24,xgboost,log,log1p PM2.5,station_site_1422,0.000394,1500
+24,catboost,log,log1p PM2.5,pm25_lag_0,0.166972,1500
+24,catboost,log,log1p PM2.5,pm25_lag_1,0.053496,1500
+24,catboost,log,log1p PM2.5,pm25_lag_3,0.003213,1500
+24,catboost,log,log1p PM2.5,pm25_lag_6,0.0,1500
+24,catboost,log,log1p PM2.5,pm25_lag_12,0.0,1500
+24,catboost,log,log1p PM2.5,pm25_lag_24,0.009178,1500
+24,catboost,log,log1p PM2.5,pm25_lag_48,0.00228,1500
+24,catboost,log,log1p PM2.5,pm25_lag_72,0.0,1500
+24,catboost,log,log1p PM2.5,pm25_lag_168,0.008665,1500
+24,catboost,log,log1p PM2.5,pm25_roll_mean_24,0.026609,1500
+24,catboost,log,log1p PM2.5,pm25_roll_std_24,0.000499,1500
+24,catboost,log,log1p PM2.5,pm25_roll_mean_72,0.003144,1500
+24,catboost,log,log1p PM2.5,pm25_roll_std_72,0.001927,1500
+24,catboost,log,log1p PM2.5,pm25_roll_mean_168,0.012537,1500
+24,catboost,log,log1p PM2.5,pm25_roll_std_168,0.0,1500
+24,catboost,log,log1p PM2.5,pm25_same_hour_7day,0.175922,1500
+24,catboost,log,log1p PM2.5,neighbour_pm25_mean,0.012243,1500
+24,catboost,log,log1p PM2.5,neighbour_pm25_nearest,0.001934,1500
+24,catboost,log,log1p PM2.5,hour_sin,0.004678,1500
+24,catboost,log,log1p PM2.5,hour_cos,0.007084,1500
+24,catboost,log,log1p PM2.5,dow_sin,0.002227,1500
+24,catboost,log,log1p PM2.5,dow_cos,0.002206,1500
+24,catboost,log,log1p PM2.5,doy_sin,0.014557,1500
+24,catboost,log,log1p PM2.5,doy_cos,0.05653,1500
+24,catboost,log,log1p PM2.5,is_weekend,0.00036,1500
+24,catboost,log,log1p PM2.5,origin_diwali_window,0.000339,1500
+24,catboost,log,log1p PM2.5,target_month,0.001464,1500
+24,catboost,log,log1p PM2.5,target_diwali_window,0.000119,1500
+24,catboost,log,log1p PM2.5,wx_temp,0.011624,1500
+24,catboost,log,log1p PM2.5,wx_rh,0.0,1500
+24,catboost,log,log1p PM2.5,wx_rain,0.0,1500
+24,catboost,log,log1p PM2.5,wx_precip,0.00011,1500
+24,catboost,log,log1p PM2.5,wx_wind_speed,0.007961,1500
+24,catboost,log,log1p PM2.5,wx_wind_dir,0.012129,1500
+24,catboost,log,log1p PM2.5,wx_gust,0.014634,1500
+24,catboost,log,log1p PM2.5,wx_pressure,0.023127,1500
+24,catboost,log,log1p PM2.5,wx_cloud,0.022092,1500
+24,catboost,log,log1p PM2.5,wx_wind_u,0.018234,1500
+24,catboost,log,log1p PM2.5,wx_wind_v,0.000645,1500
+24,catboost,log,log1p PM2.5,wx_rain_24h,0.07428,1500
+24,catboost,log,log1p PM2.5,wx_wind_speed_mean_24h,0.003837,1500
+24,catboost,log,log1p PM2.5,fc_temp,0.022043,1500
+24,catboost,log,log1p PM2.5,fc_rh,0.000765,1500
+24,catboost,log,log1p PM2.5,fc_precip,0.001069,1500
+24,catboost,log,log1p PM2.5,fc_rain,0.0,1500
+24,catboost,log,log1p PM2.5,fc_wind_speed,0.051937,1500
+24,catboost,log,log1p PM2.5,fc_wind_dir,0.0,1500
+24,catboost,log,log1p PM2.5,fc_gust,0.016624,1500
+24,catboost,log,log1p PM2.5,fc_pressure,0.004019,1500
+24,catboost,log,log1p PM2.5,fc_cloud,0.0,1500
+24,catboost,log,log1p PM2.5,fc_wind_u,0.014724,1500
+24,catboost,log,log1p PM2.5,fc_wind_v,0.013609,1500
+24,catboost,log,log1p PM2.5,fire_punjab_count_24h,0.001185,1500
+24,catboost,log,log1p PM2.5,fire_punjab_frp_24h,0.000766,1500
+24,catboost,log,log1p PM2.5,fire_haryana_count_24h,0.016995,1500
+24,catboost,log,log1p PM2.5,fire_haryana_frp_24h,0.005535,1500
+24,catboost,log,log1p PM2.5,fire_punjab_count_72h,0.002246,1500
+24,catboost,log,log1p PM2.5,fire_punjab_frp_72h,0.000824,1500
+24,catboost,log,log1p PM2.5,fire_haryana_count_72h,0.005649,1500
+24,catboost,log,log1p PM2.5,fire_haryana_frp_72h,0.004444,1500
+24,catboost,log,log1p PM2.5,upwind_nw,0.0,1500
+24,catboost,log,log1p PM2.5,upwind_fire_count_24h,0.002901,1500
+24,catboost,log,log1p PM2.5,upwind_fire_frp_24h,0.003012,1500
+24,catboost,log,log1p PM2.5,upwind_fire_count_72h,0.000723,1500
+24,catboost,log,log1p PM2.5,upwind_fire_frp_72h,0.001131,1500
+24,catboost,log,log1p PM2.5,fire_year_complete,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_103,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_105,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_108,0.004453,1500
+24,catboost,log,log1p PM2.5,station_site_109,0.006191,1500
+24,catboost,log,log1p PM2.5,station_site_113,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_114,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_115,0.000237,1500
+24,catboost,log,log1p PM2.5,station_site_117,0.002258,1500
+24,catboost,log,log1p PM2.5,station_site_122,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_124,0.0,1500
+24,catboost,log,log1p PM2.5,station_site_125,0.002808,1500
+24,catboost,log,log1p PM2.5,station_site_1422,0.0,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_0,0.073746,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_1,0.039242,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_3,0.008162,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_6,0.0,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_12,0.00135,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_24,0.004203,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_48,0.000814,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_72,0.000548,1500
+48,lightgbm,log,log1p PM2.5,pm25_lag_168,0.009553,1500
+48,lightgbm,log,log1p PM2.5,pm25_roll_mean_24,0.010963,1500
+48,lightgbm,log,log1p PM2.5,pm25_roll_std_24,7.2e-05,1500
+48,lightgbm,log,log1p PM2.5,pm25_roll_mean_72,0.006408,1500
+48,lightgbm,log,log1p PM2.5,pm25_roll_std_72,0.001598,1500
+48,lightgbm,log,log1p PM2.5,pm25_roll_mean_168,0.020812,1500
+48,lightgbm,log,log1p PM2.5,pm25_roll_std_168,0.000662,1500
+48,lightgbm,log,log1p PM2.5,pm25_same_hour_7day,0.288826,1500
+48,lightgbm,log,log1p PM2.5,neighbour_pm25_mean,0.001114,1500
+48,lightgbm,log,log1p PM2.5,neighbour_pm25_nearest,0.003138,1500
+48,lightgbm,log,log1p PM2.5,hour_sin,0.007435,1500
+48,lightgbm,log,log1p PM2.5,hour_cos,0.006619,1500
+48,lightgbm,log,log1p PM2.5,dow_sin,0.006039,1500
+48,lightgbm,log,log1p PM2.5,dow_cos,0.001683,1500
+48,lightgbm,log,log1p PM2.5,doy_sin,0.029949,1500
+48,lightgbm,log,log1p PM2.5,doy_cos,0.020114,1500
+48,lightgbm,log,log1p PM2.5,is_weekend,0.000976,1500
+48,lightgbm,log,log1p PM2.5,origin_diwali_window,0.00024,1500
+48,lightgbm,log,log1p PM2.5,target_month,0.001812,1500
+48,lightgbm,log,log1p PM2.5,target_diwali_window,0.000526,1500
+48,lightgbm,log,log1p PM2.5,wx_temp,0.02632,1500
+48,lightgbm,log,log1p PM2.5,wx_rh,0.000431,1500
+48,lightgbm,log,log1p PM2.5,wx_rain,0.000147,1500
+48,lightgbm,log,log1p PM2.5,wx_precip,0.0,1500
+48,lightgbm,log,log1p PM2.5,wx_wind_speed,3e-05,1500
+48,lightgbm,log,log1p PM2.5,wx_wind_dir,0.013426,1500
+48,lightgbm,log,log1p PM2.5,wx_gust,0.000254,1500
+48,lightgbm,log,log1p PM2.5,wx_pressure,0.042586,1500
+48,lightgbm,log,log1p PM2.5,wx_cloud,0.02592,1500
+48,lightgbm,log,log1p PM2.5,wx_wind_u,0.025239,1500
+48,lightgbm,log,log1p PM2.5,wx_wind_v,0.000616,1500
+48,lightgbm,log,log1p PM2.5,wx_rain_24h,0.020215,1500
+48,lightgbm,log,log1p PM2.5,wx_wind_speed_mean_24h,0.008089,1500
+48,lightgbm,log,log1p PM2.5,fc_temp,0.0241,1500
+48,lightgbm,log,log1p PM2.5,fc_rh,0.00855,1500
+48,lightgbm,log,log1p PM2.5,fc_precip,0.000191,1500
+48,lightgbm,log,log1p PM2.5,fc_rain,0.002137,1500
+48,lightgbm,log,log1p PM2.5,fc_wind_speed,0.047987,1500
+48,lightgbm,log,log1p PM2.5,fc_wind_dir,0.001855,1500
+48,lightgbm,log,log1p PM2.5,fc_gust,0.039552,1500
+48,lightgbm,log,log1p PM2.5,fc_pressure,0.000766,1500
+48,lightgbm,log,log1p PM2.5,fc_cloud,0.015262,1500
+48,lightgbm,log,log1p PM2.5,fc_wind_u,0.004788,1500
+48,lightgbm,log,log1p PM2.5,fc_wind_v,0.001572,1500
+48,lightgbm,log,log1p PM2.5,fire_punjab_count_24h,0.00687,1500
+48,lightgbm,log,log1p PM2.5,fire_punjab_frp_24h,0.005093,1500
+48,lightgbm,log,log1p PM2.5,fire_haryana_count_24h,0.014413,1500
+48,lightgbm,log,log1p PM2.5,fire_haryana_frp_24h,0.018917,1500
+48,lightgbm,log,log1p PM2.5,fire_punjab_count_72h,0.009441,1500
+48,lightgbm,log,log1p PM2.5,fire_punjab_frp_72h,0.015337,1500
+48,lightgbm,log,log1p PM2.5,fire_haryana_count_72h,0.05633,1500
+48,lightgbm,log,log1p PM2.5,fire_haryana_frp_72h,0.004563,1500
+48,lightgbm,log,log1p PM2.5,upwind_nw,0.0,1500
+48,lightgbm,log,log1p PM2.5,upwind_fire_count_24h,0.001142,1500
+48,lightgbm,log,log1p PM2.5,upwind_fire_frp_24h,0.001705,1500
+48,lightgbm,log,log1p PM2.5,upwind_fire_count_72h,0.000683,1500
+48,lightgbm,log,log1p PM2.5,upwind_fire_frp_72h,0.000895,1500
+48,lightgbm,log,log1p PM2.5,fire_year_complete,0.0,1500
+48,lightgbm,log,log1p PM2.5,station_site_103,0.000703,1500
+48,lightgbm,log,log1p PM2.5,station_site_105,0.0,1500
+48,lightgbm,log,log1p PM2.5,station_site_108,0.002416,1500
+48,lightgbm,log,log1p PM2.5,station_site_109,0.01095,1500
+48,lightgbm,log,log1p PM2.5,station_site_113,0.000264,1500
+48,lightgbm,log,log1p PM2.5,station_site_114,0.002344,1500
+48,lightgbm,log,log1p PM2.5,station_site_115,0.002843,1500
+48,lightgbm,log,log1p PM2.5,station_site_117,0.002829,1500
+48,lightgbm,log,log1p PM2.5,station_site_122,0.0,1500
+48,lightgbm,log,log1p PM2.5,station_site_124,0.001844,1500
+48,lightgbm,log,log1p PM2.5,station_site_125,0.005214,1500
+48,lightgbm,log,log1p PM2.5,station_site_1422,0.00119,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_0,0.078886,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_1,0.041108,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_3,0.007567,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_6,7.1e-05,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_12,0.001851,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_24,0.006111,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_48,0.000804,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_72,0.000543,1500
+48,xgboost,log,log1p PM2.5,pm25_lag_168,0.009113,1500
+48,xgboost,log,log1p PM2.5,pm25_roll_mean_24,0.011673,1500
+48,xgboost,log,log1p PM2.5,pm25_roll_std_24,0.000109,1500
+48,xgboost,log,log1p PM2.5,pm25_roll_mean_72,0.005231,1500
+48,xgboost,log,log1p PM2.5,pm25_roll_std_72,0.003812,1500
+48,xgboost,log,log1p PM2.5,pm25_roll_mean_168,0.021503,1500
+48,xgboost,log,log1p PM2.5,pm25_roll_std_168,0.001077,1500
+48,xgboost,log,log1p PM2.5,pm25_same_hour_7day,0.280411,1500
+48,xgboost,log,log1p PM2.5,neighbour_pm25_mean,0.003353,1500
+48,xgboost,log,log1p PM2.5,neighbour_pm25_nearest,0.003808,1500
+48,xgboost,log,log1p PM2.5,hour_sin,0.007886,1500
+48,xgboost,log,log1p PM2.5,hour_cos,0.006514,1500
+48,xgboost,log,log1p PM2.5,dow_sin,0.005357,1500
+48,xgboost,log,log1p PM2.5,dow_cos,0.003803,1500
+48,xgboost,log,log1p PM2.5,doy_sin,0.035079,1500
+48,xgboost,log,log1p PM2.5,doy_cos,0.025568,1500
+48,xgboost,log,log1p PM2.5,is_weekend,0.000306,1500
+48,xgboost,log,log1p PM2.5,origin_diwali_window,8.5e-05,1500
+48,xgboost,log,log1p PM2.5,target_month,0.002836,1500
+48,xgboost,log,log1p PM2.5,target_diwali_window,0.00049,1500
+48,xgboost,log,log1p PM2.5,wx_temp,0.027881,1500
+48,xgboost,log,log1p PM2.5,wx_rh,0.00067,1500
+48,xgboost,log,log1p PM2.5,wx_rain,0.000637,1500
+48,xgboost,log,log1p PM2.5,wx_precip,0.0,1500
+48,xgboost,log,log1p PM2.5,wx_wind_speed,0.000535,1500
+48,xgboost,log,log1p PM2.5,wx_wind_dir,0.019577,1500
+48,xgboost,log,log1p PM2.5,wx_gust,0.000311,1500
+48,xgboost,log,log1p PM2.5,wx_pressure,0.038897,1500
+48,xgboost,log,log1p PM2.5,wx_cloud,0.026926,1500
+48,xgboost,log,log1p PM2.5,wx_wind_u,0.026733,1500
+48,xgboost,log,log1p PM2.5,wx_wind_v,0.001878,1500
+48,xgboost,log,log1p PM2.5,wx_rain_24h,0.022218,1500
+48,xgboost,log,log1p PM2.5,wx_wind_speed_mean_24h,0.010374,1500
+48,xgboost,log,log1p PM2.5,fc_temp,0.022772,1500
+48,xgboost,log,log1p PM2.5,fc_rh,0.007613,1500
+48,xgboost,log,log1p PM2.5,fc_precip,0.000472,1500
+48,xgboost,log,log1p PM2.5,fc_rain,0.005907,1500
+48,xgboost,log,log1p PM2.5,fc_wind_speed,0.049352,1500
+48,xgboost,log,log1p PM2.5,fc_wind_dir,0.001808,1500
+48,xgboost,log,log1p PM2.5,fc_gust,0.044422,1500
+48,xgboost,log,log1p PM2.5,fc_pressure,0.001026,1500
+48,xgboost,log,log1p PM2.5,fc_cloud,0.017217,1500
+48,xgboost,log,log1p PM2.5,fc_wind_u,0.005203,1500
+48,xgboost,log,log1p PM2.5,fc_wind_v,0.000532,1500
+48,xgboost,log,log1p PM2.5,fire_punjab_count_24h,0.005232,1500
+48,xgboost,log,log1p PM2.5,fire_punjab_frp_24h,0.005387,1500
+48,xgboost,log,log1p PM2.5,fire_haryana_count_24h,0.01562,1500
+48,xgboost,log,log1p PM2.5,fire_haryana_frp_24h,0.020105,1500
+48,xgboost,log,log1p PM2.5,fire_punjab_count_72h,0.01933,1500
+48,xgboost,log,log1p PM2.5,fire_punjab_frp_72h,0.014842,1500
+48,xgboost,log,log1p PM2.5,fire_haryana_count_72h,0.072726,1500
+48,xgboost,log,log1p PM2.5,fire_haryana_frp_72h,0.004125,1500
+48,xgboost,log,log1p PM2.5,upwind_nw,0.0,1500
+48,xgboost,log,log1p PM2.5,upwind_fire_count_24h,0.000571,1500
+48,xgboost,log,log1p PM2.5,upwind_fire_frp_24h,0.001368,1500
+48,xgboost,log,log1p PM2.5,upwind_fire_count_72h,0.000349,1500
+48,xgboost,log,log1p PM2.5,upwind_fire_frp_72h,0.000628,1500
+48,xgboost,log,log1p PM2.5,fire_year_complete,0.0,1500
+48,xgboost,log,log1p PM2.5,station_site_103,0.000473,1500
+48,xgboost,log,log1p PM2.5,station_site_105,0.0,1500
+48,xgboost,log,log1p PM2.5,station_site_108,0.002983,1500
+48,xgboost,log,log1p PM2.5,station_site_109,0.011734,1500
+48,xgboost,log,log1p PM2.5,station_site_113,0.001129,1500
+48,xgboost,log,log1p PM2.5,station_site_114,0.002483,1500
+48,xgboost,log,log1p PM2.5,station_site_115,0.003038,1500
+48,xgboost,log,log1p PM2.5,station_site_117,0.003339,1500
+48,xgboost,log,log1p PM2.5,station_site_122,0.0,1500
+48,xgboost,log,log1p PM2.5,station_site_124,0.002344,1500
+48,xgboost,log,log1p PM2.5,station_site_125,0.005835,1500
+48,xgboost,log,log1p PM2.5,station_site_1422,0.000523,1500
+48,catboost,log,log1p PM2.5,pm25_lag_0,0.105668,1500
+48,catboost,log,log1p PM2.5,pm25_lag_1,0.044581,1500
+48,catboost,log,log1p PM2.5,pm25_lag_3,0.004354,1500
+48,catboost,log,log1p PM2.5,pm25_lag_6,0.0,1500
+48,catboost,log,log1p PM2.5,pm25_lag_12,0.002803,1500
+48,catboost,log,log1p PM2.5,pm25_lag_24,0.004616,1500
+48,catboost,log,log1p PM2.5,pm25_lag_48,0.000207,1500
+48,catboost,log,log1p PM2.5,pm25_lag_72,0.000219,1500
+48,catboost,log,log1p PM2.5,pm25_lag_168,0.009147,1500
+48,catboost,log,log1p PM2.5,pm25_roll_mean_24,0.014391,1500
+48,catboost,log,log1p PM2.5,pm25_roll_std_24,0.0,1500
+48,catboost,log,log1p PM2.5,pm25_roll_mean_72,0.005306,1500
+48,catboost,log,log1p PM2.5,pm25_roll_std_72,0.004099,1500
+48,catboost,log,log1p PM2.5,pm25_roll_mean_168,0.00399,1500
+48,catboost,log,log1p PM2.5,pm25_roll_std_168,0.002637,1500
+48,catboost,log,log1p PM2.5,pm25_same_hour_7day,0.190137,1500
+48,catboost,log,log1p PM2.5,neighbour_pm25_mean,0.009111,1500
+48,catboost,log,log1p PM2.5,neighbour_pm25_nearest,0.006021,1500
+48,catboost,log,log1p PM2.5,hour_sin,0.007718,1500
+48,catboost,log,log1p PM2.5,hour_cos,0.008985,1500
+48,catboost,log,log1p PM2.5,dow_sin,0.008395,1500
+48,catboost,log,log1p PM2.5,dow_cos,0.001618,1500
+48,catboost,log,log1p PM2.5,doy_sin,0.037422,1500
+48,catboost,log,log1p PM2.5,doy_cos,0.077651,1500
+48,catboost,log,log1p PM2.5,is_weekend,0.000325,1500
+48,catboost,log,log1p PM2.5,origin_diwali_window,0.000275,1500
+48,catboost,log,log1p PM2.5,target_month,0.018331,1500
+48,catboost,log,log1p PM2.5,target_diwali_window,0.000657,1500
+48,catboost,log,log1p PM2.5,wx_temp,0.043827,1500
+48,catboost,log,log1p PM2.5,wx_rh,0.0,1500
+48,catboost,log,log1p PM2.5,wx_rain,0.0,1500
+48,catboost,log,log1p PM2.5,wx_precip,0.0,1500
+48,catboost,log,log1p PM2.5,wx_wind_speed,0.000404,1500
+48,catboost,log,log1p PM2.5,wx_wind_dir,0.029856,1500
+48,catboost,log,log1p PM2.5,wx_gust,0.0,1500
+48,catboost,log,log1p PM2.5,wx_pressure,0.047623,1500
+48,catboost,log,log1p PM2.5,wx_cloud,0.035428,1500
+48,catboost,log,log1p PM2.5,wx_wind_u,0.022255,1500
+48,catboost,log,log1p PM2.5,wx_wind_v,0.000316,1500
+48,catboost,log,log1p PM2.5,wx_rain_24h,0.035864,1500
+48,catboost,log,log1p PM2.5,wx_wind_speed_mean_24h,0.01294,1500
+48,catboost,log,log1p PM2.5,fc_temp,0.034071,1500
+48,catboost,log,log1p PM2.5,fc_rh,0.006625,1500
+48,catboost,log,log1p PM2.5,fc_precip,0.0,1500
+48,catboost,log,log1p PM2.5,fc_rain,0.00976,1500
+48,catboost,log,log1p PM2.5,fc_wind_speed,0.05526,1500
+48,catboost,log,log1p PM2.5,fc_wind_dir,0.000711,1500
+48,catboost,log,log1p PM2.5,fc_gust,0.040474,1500
+48,catboost,log,log1p PM2.5,fc_pressure,0.006675,1500
+48,catboost,log,log1p PM2.5,fc_cloud,0.001465,1500
+48,catboost,log,log1p PM2.5,fc_wind_u,0.018718,1500
+48,catboost,log,log1p PM2.5,fc_wind_v,0.021535,1500
+48,catboost,log,log1p PM2.5,fire_punjab_count_24h,0.003442,1500
+48,catboost,log,log1p PM2.5,fire_punjab_frp_24h,0.005947,1500
+48,catboost,log,log1p PM2.5,fire_haryana_count_24h,0.007137,1500
+48,catboost,log,log1p PM2.5,fire_haryana_frp_24h,0.022505,1500
+48,catboost,log,log1p PM2.5,fire_punjab_count_72h,0.008423,1500
+48,catboost,log,log1p PM2.5,fire_punjab_frp_72h,0.009974,1500
+48,catboost,log,log1p PM2.5,fire_haryana_count_72h,0.025199,1500
+48,catboost,log,log1p PM2.5,fire_haryana_frp_72h,0.0252,1500
+48,catboost,log,log1p PM2.5,upwind_nw,0.0,1500
+48,catboost,log,log1p PM2.5,upwind_fire_count_24h,0.000869,1500
+48,catboost,log,log1p PM2.5,upwind_fire_frp_24h,0.0,1500
+48,catboost,log,log1p PM2.5,upwind_fire_count_72h,0.000475,1500
+48,catboost,log,log1p PM2.5,upwind_fire_frp_72h,0.001508,1500
+48,catboost,log,log1p PM2.5,fire_year_complete,0.0,1500
+48,catboost,log,log1p PM2.5,station_site_103,0.001468,1500
+48,catboost,log,log1p PM2.5,station_site_105,0.0,1500
+48,catboost,log,log1p PM2.5,station_site_108,0.005486,1500
+48,catboost,log,log1p PM2.5,station_site_109,0.011256,1500
+48,catboost,log,log1p PM2.5,station_site_113,0.000769,1500
+48,catboost,log,log1p PM2.5,station_site_114,0.001422,1500
+48,catboost,log,log1p PM2.5,station_site_115,0.003001,1500
+48,catboost,log,log1p PM2.5,station_site_117,0.002857,1500
+48,catboost,log,log1p PM2.5,station_site_122,0.0,1500
+48,catboost,log,log1p PM2.5,station_site_124,0.001694,1500
+48,catboost,log,log1p PM2.5,station_site_125,0.00561,1500
+48,catboost,log,log1p PM2.5,station_site_1422,0.000208,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_0,0.041911,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_1,0.032096,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_3,0.003828,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_6,0.0,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_12,0.0,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_24,0.004357,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_48,0.000234,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_72,0.002607,1500
+72,lightgbm,log,log1p PM2.5,pm25_lag_168,0.011198,1500
+72,lightgbm,log,log1p PM2.5,pm25_roll_mean_24,0.00214,1500
+72,lightgbm,log,log1p PM2.5,pm25_roll_std_24,0.0,1500
+72,lightgbm,log,log1p PM2.5,pm25_roll_mean_72,0.00877,1500
+72,lightgbm,log,log1p PM2.5,pm25_roll_std_72,4.4e-05,1500
+72,lightgbm,log,log1p PM2.5,pm25_roll_mean_168,0.017614,1500
+72,lightgbm,log,log1p PM2.5,pm25_roll_std_168,0.000984,1500
+72,lightgbm,log,log1p PM2.5,pm25_same_hour_7day,0.29913,1500
+72,lightgbm,log,log1p PM2.5,neighbour_pm25_mean,0.001196,1500
+72,lightgbm,log,log1p PM2.5,neighbour_pm25_nearest,0.002408,1500
+72,lightgbm,log,log1p PM2.5,hour_sin,0.010728,1500
+72,lightgbm,log,log1p PM2.5,hour_cos,0.007251,1500
+72,lightgbm,log,log1p PM2.5,dow_sin,0.003587,1500
+72,lightgbm,log,log1p PM2.5,dow_cos,0.001056,1500
+72,lightgbm,log,log1p PM2.5,doy_sin,0.034722,1500
+72,lightgbm,log,log1p PM2.5,doy_cos,0.039697,1500
+72,lightgbm,log,log1p PM2.5,is_weekend,0.001065,1500
+72,lightgbm,log,log1p PM2.5,origin_diwali_window,0.000301,1500
+72,lightgbm,log,log1p PM2.5,target_month,0.007855,1500
+72,lightgbm,log,log1p PM2.5,target_diwali_window,4.8e-05,1500
+72,lightgbm,log,log1p PM2.5,wx_temp,0.024038,1500
+72,lightgbm,log,log1p PM2.5,wx_rh,0.000117,1500
+72,lightgbm,log,log1p PM2.5,wx_rain,0.0,1500
+72,lightgbm,log,log1p PM2.5,wx_precip,0.0,1500
+72,lightgbm,log,log1p PM2.5,wx_wind_speed,0.0,1500
+72,lightgbm,log,log1p PM2.5,wx_wind_dir,0.010417,1500
+72,lightgbm,log,log1p PM2.5,wx_gust,0.00012,1500
+72,lightgbm,log,log1p PM2.5,wx_pressure,0.048467,1500
+72,lightgbm,log,log1p PM2.5,wx_cloud,0.023005,1500
+72,lightgbm,log,log1p PM2.5,wx_wind_u,0.022207,1500
+72,lightgbm,log,log1p PM2.5,wx_wind_v,0.000161,1500
+72,lightgbm,log,log1p PM2.5,wx_rain_24h,0.015217,1500
+72,lightgbm,log,log1p PM2.5,wx_wind_speed_mean_24h,0.006846,1500
+72,lightgbm,log,log1p PM2.5,fc_temp,0.013359,1500
+72,lightgbm,log,log1p PM2.5,fc_rh,0.014609,1500
+72,lightgbm,log,log1p PM2.5,fc_precip,0.0,1500
+72,lightgbm,log,log1p PM2.5,fc_rain,0.0,1500
+72,lightgbm,log,log1p PM2.5,fc_wind_speed,0.053456,1500
+72,lightgbm,log,log1p PM2.5,fc_wind_dir,0.002883,1500
+72,lightgbm,log,log1p PM2.5,fc_gust,0.036119,1500
+72,lightgbm,log,log1p PM2.5,fc_pressure,0.001665,1500
+72,lightgbm,log,log1p PM2.5,fc_cloud,0.009734,1500
+72,lightgbm,log,log1p PM2.5,fc_wind_u,0.003806,1500
+72,lightgbm,log,log1p PM2.5,fc_wind_v,0.001626,1500
+72,lightgbm,log,log1p PM2.5,fire_punjab_count_24h,0.002537,1500
+72,lightgbm,log,log1p PM2.5,fire_punjab_frp_24h,0.003855,1500
+72,lightgbm,log,log1p PM2.5,fire_haryana_count_24h,0.010675,1500
+72,lightgbm,log,log1p PM2.5,fire_haryana_frp_24h,0.003003,1500
+72,lightgbm,log,log1p PM2.5,fire_punjab_count_72h,0.008099,1500
+72,lightgbm,log,log1p PM2.5,fire_punjab_frp_72h,0.020271,1500
+72,lightgbm,log,log1p PM2.5,fire_haryana_count_72h,0.050601,1500
+72,lightgbm,log,log1p PM2.5,fire_haryana_frp_72h,0.017542,1500
+72,lightgbm,log,log1p PM2.5,upwind_nw,0.0,1500
+72,lightgbm,log,log1p PM2.5,upwind_fire_count_24h,0.000987,1500
+72,lightgbm,log,log1p PM2.5,upwind_fire_frp_24h,0.000922,1500
+72,lightgbm,log,log1p PM2.5,upwind_fire_count_72h,0.001666,1500
+72,lightgbm,log,log1p PM2.5,upwind_fire_frp_72h,0.00014,1500
+72,lightgbm,log,log1p PM2.5,fire_year_complete,0.0,1500
+72,lightgbm,log,log1p PM2.5,station_site_103,0.001266,1500
+72,lightgbm,log,log1p PM2.5,station_site_105,0.0,1500
+72,lightgbm,log,log1p PM2.5,station_site_108,0.004616,1500
+72,lightgbm,log,log1p PM2.5,station_site_109,0.011036,1500
+72,lightgbm,log,log1p PM2.5,station_site_113,0.0,1500
+72,lightgbm,log,log1p PM2.5,station_site_114,0.002672,1500
+72,lightgbm,log,log1p PM2.5,station_site_115,0.003828,1500
+72,lightgbm,log,log1p PM2.5,station_site_117,0.003732,1500
+72,lightgbm,log,log1p PM2.5,station_site_122,0.0,1500
+72,lightgbm,log,log1p PM2.5,station_site_124,0.002427,1500
+72,lightgbm,log,log1p PM2.5,station_site_125,0.006279,1500
+72,lightgbm,log,log1p PM2.5,station_site_1422,0.001559,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_0,0.053375,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_1,0.035202,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_3,0.00238,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_6,0.0,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_12,0.000114,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_24,0.004835,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_48,0.000288,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_72,0.001435,1500
+72,xgboost,log,log1p PM2.5,pm25_lag_168,0.009299,1500
+72,xgboost,log,log1p PM2.5,pm25_roll_mean_24,0.002041,1500
+72,xgboost,log,log1p PM2.5,pm25_roll_std_24,5.9e-05,1500
+72,xgboost,log,log1p PM2.5,pm25_roll_mean_72,0.006865,1500
+72,xgboost,log,log1p PM2.5,pm25_roll_std_72,0.001182,1500
+72,xgboost,log,log1p PM2.5,pm25_roll_mean_168,0.027581,1500
+72,xgboost,log,log1p PM2.5,pm25_roll_std_168,0.000946,1500
+72,xgboost,log,log1p PM2.5,pm25_same_hour_7day,0.280936,1500
+72,xgboost,log,log1p PM2.5,neighbour_pm25_mean,0.000658,1500
+72,xgboost,log,log1p PM2.5,neighbour_pm25_nearest,0.00312,1500
+72,xgboost,log,log1p PM2.5,hour_sin,0.010989,1500
+72,xgboost,log,log1p PM2.5,hour_cos,0.008867,1500
+72,xgboost,log,log1p PM2.5,dow_sin,0.003047,1500
+72,xgboost,log,log1p PM2.5,dow_cos,0.000119,1500
+72,xgboost,log,log1p PM2.5,doy_sin,0.036716,1500
+72,xgboost,log,log1p PM2.5,doy_cos,0.034132,1500
+72,xgboost,log,log1p PM2.5,is_weekend,0.00022,1500
+72,xgboost,log,log1p PM2.5,origin_diwali_window,0.000127,1500
+72,xgboost,log,log1p PM2.5,target_month,0.006074,1500
+72,xgboost,log,log1p PM2.5,target_diwali_window,0.000186,1500
+72,xgboost,log,log1p PM2.5,wx_temp,0.026929,1500
+72,xgboost,log,log1p PM2.5,wx_rh,0.000654,1500
+72,xgboost,log,log1p PM2.5,wx_rain,5e-06,1500
+72,xgboost,log,log1p PM2.5,wx_precip,0.0,1500
+72,xgboost,log,log1p PM2.5,wx_wind_speed,1e-06,1500
+72,xgboost,log,log1p PM2.5,wx_wind_dir,0.017689,1500
+72,xgboost,log,log1p PM2.5,wx_gust,0.000394,1500
+72,xgboost,log,log1p PM2.5,wx_pressure,0.052872,1500
+72,xgboost,log,log1p PM2.5,wx_cloud,0.030591,1500
+72,xgboost,log,log1p PM2.5,wx_wind_u,0.019346,1500
+72,xgboost,log,log1p PM2.5,wx_wind_v,3.9e-05,1500
+72,xgboost,log,log1p PM2.5,wx_rain_24h,0.008138,1500
+72,xgboost,log,log1p PM2.5,wx_wind_speed_mean_24h,0.006977,1500
+72,xgboost,log,log1p PM2.5,fc_temp,0.020675,1500
+72,xgboost,log,log1p PM2.5,fc_rh,0.015389,1500
+72,xgboost,log,log1p PM2.5,fc_precip,0.000135,1500
+72,xgboost,log,log1p PM2.5,fc_rain,0.000391,1500
+72,xgboost,log,log1p PM2.5,fc_wind_speed,0.062773,1500
+72,xgboost,log,log1p PM2.5,fc_wind_dir,0.001187,1500
+72,xgboost,log,log1p PM2.5,fc_gust,0.045026,1500
+72,xgboost,log,log1p PM2.5,fc_pressure,0.002489,1500
+72,xgboost,log,log1p PM2.5,fc_cloud,0.004866,1500
+72,xgboost,log,log1p PM2.5,fc_wind_u,0.006251,1500
+72,xgboost,log,log1p PM2.5,fc_wind_v,0.000203,1500
+72,xgboost,log,log1p PM2.5,fire_punjab_count_24h,0.001725,1500
+72,xgboost,log,log1p PM2.5,fire_punjab_frp_24h,0.00564,1500
+72,xgboost,log,log1p PM2.5,fire_haryana_count_24h,0.009771,1500
+72,xgboost,log,log1p PM2.5,fire_haryana_frp_24h,0.005163,1500
+72,xgboost,log,log1p PM2.5,fire_punjab_count_72h,0.009463,1500
+72,xgboost,log,log1p PM2.5,fire_punjab_frp_72h,0.011058,1500
+72,xgboost,log,log1p PM2.5,fire_haryana_count_72h,0.047186,1500
+72,xgboost,log,log1p PM2.5,fire_haryana_frp_72h,0.00674,1500
+72,xgboost,log,log1p PM2.5,upwind_nw,0.0,1500
+72,xgboost,log,log1p PM2.5,upwind_fire_count_24h,0.000712,1500
+72,xgboost,log,log1p PM2.5,upwind_fire_frp_24h,0.000756,1500
+72,xgboost,log,log1p PM2.5,upwind_fire_count_72h,0.000352,1500
+72,xgboost,log,log1p PM2.5,upwind_fire_frp_72h,0.000243,1500
+72,xgboost,log,log1p PM2.5,fire_year_complete,0.0,1500
+72,xgboost,log,log1p PM2.5,station_site_103,0.000623,1500
+72,xgboost,log,log1p PM2.5,station_site_105,0.0,1500
+72,xgboost,log,log1p PM2.5,station_site_108,0.005163,1500
+72,xgboost,log,log1p PM2.5,station_site_109,0.012457,1500
+72,xgboost,log,log1p PM2.5,station_site_113,0.00082,1500
+72,xgboost,log,log1p PM2.5,station_site_114,0.004187,1500
+72,xgboost,log,log1p PM2.5,station_site_115,0.003429,1500
+72,xgboost,log,log1p PM2.5,station_site_117,0.003244,1500
+72,xgboost,log,log1p PM2.5,station_site_122,0.000123,1500
+72,xgboost,log,log1p PM2.5,station_site_124,0.002424,1500
+72,xgboost,log,log1p PM2.5,station_site_125,0.005222,1500
+72,xgboost,log,log1p PM2.5,station_site_1422,0.000456,1500
+72,catboost,direct,PM2.5,pm25_lag_0,6.445011,1500
+72,catboost,direct,PM2.5,pm25_lag_1,3.907888,1500
+72,catboost,direct,PM2.5,pm25_lag_3,0.067035,1500
+72,catboost,direct,PM2.5,pm25_lag_6,0.0,1500
+72,catboost,direct,PM2.5,pm25_lag_12,0.0,1500
+72,catboost,direct,PM2.5,pm25_lag_24,0.783982,1500
+72,catboost,direct,PM2.5,pm25_lag_48,0.166983,1500
+72,catboost,direct,PM2.5,pm25_lag_72,0.095844,1500
+72,catboost,direct,PM2.5,pm25_lag_168,1.226216,1500
+72,catboost,direct,PM2.5,pm25_roll_mean_24,0.485273,1500
+72,catboost,direct,PM2.5,pm25_roll_std_24,0.0,1500
+72,catboost,direct,PM2.5,pm25_roll_mean_72,0.0,1500
+72,catboost,direct,PM2.5,pm25_roll_std_72,0.041079,1500
+72,catboost,direct,PM2.5,pm25_roll_mean_168,0.104084,1500
+72,catboost,direct,PM2.5,pm25_roll_std_168,0.073685,1500
+72,catboost,direct,PM2.5,pm25_same_hour_7day,13.976373,1500
+72,catboost,direct,PM2.5,neighbour_pm25_mean,0.018763,1500
+72,catboost,direct,PM2.5,neighbour_pm25_nearest,0.0,1500
+72,catboost,direct,PM2.5,hour_sin,0.376085,1500
+72,catboost,direct,PM2.5,hour_cos,1.187107,1500
+72,catboost,direct,PM2.5,dow_sin,0.270583,1500
+72,catboost,direct,PM2.5,dow_cos,0.064006,1500
+72,catboost,direct,PM2.5,doy_sin,2.74514,1500
+72,catboost,direct,PM2.5,doy_cos,8.911277,1500
+72,catboost,direct,PM2.5,is_weekend,0.017872,1500
+72,catboost,direct,PM2.5,origin_diwali_window,0.0,1500
+72,catboost,direct,PM2.5,target_month,2.354776,1500
+72,catboost,direct,PM2.5,target_diwali_window,0.08224,1500
+72,catboost,direct,PM2.5,wx_temp,2.813023,1500
+72,catboost,direct,PM2.5,wx_rh,0.008128,1500
+72,catboost,direct,PM2.5,wx_rain,0.0,1500
+72,catboost,direct,PM2.5,wx_precip,0.0,1500
+72,catboost,direct,PM2.5,wx_wind_speed,0.0,1500
+72,catboost,direct,PM2.5,wx_wind_dir,1.996825,1500
+72,catboost,direct,PM2.5,wx_gust,0.0,1500
+72,catboost,direct,PM2.5,wx_pressure,5.600548,1500
+72,catboost,direct,PM2.5,wx_cloud,2.583211,1500
+72,catboost,direct,PM2.5,wx_wind_u,0.647526,1500
+72,catboost,direct,PM2.5,wx_wind_v,0.0,1500
+72,catboost,direct,PM2.5,wx_rain_24h,0.899286,1500
+72,catboost,direct,PM2.5,wx_wind_speed_mean_24h,0.616144,1500
+72,catboost,direct,PM2.5,fc_temp,0.0,1500
+72,catboost,direct,PM2.5,fc_rh,0.0,1500
+72,catboost,direct,PM2.5,fc_precip,0.202293,1500
+72,catboost,direct,PM2.5,fc_rain,0.0,1500
+72,catboost,direct,PM2.5,fc_wind_speed,2.514302,1500
+72,catboost,direct,PM2.5,fc_wind_dir,0.227383,1500
+72,catboost,direct,PM2.5,fc_gust,0.364051,1500
+72,catboost,direct,PM2.5,fc_pressure,0.146547,1500
+72,catboost,direct,PM2.5,fc_cloud,0.0,1500
+72,catboost,direct,PM2.5,fc_wind_u,0.690194,1500
+72,catboost,direct,PM2.5,fc_wind_v,0.0,1500
+72,catboost,direct,PM2.5,fire_punjab_count_24h,0.119411,1500
+72,catboost,direct,PM2.5,fire_punjab_frp_24h,0.138176,1500
+72,catboost,direct,PM2.5,fire_haryana_count_24h,0.46005,1500
+72,catboost,direct,PM2.5,fire_haryana_frp_24h,0.679301,1500
+72,catboost,direct,PM2.5,fire_punjab_count_72h,0.797723,1500
+72,catboost,direct,PM2.5,fire_punjab_frp_72h,0.943572,1500
+72,catboost,direct,PM2.5,fire_haryana_count_72h,0.273937,1500
+72,catboost,direct,PM2.5,fire_haryana_frp_72h,2.665251,1500
+72,catboost,direct,PM2.5,upwind_nw,0.460306,1500
+72,catboost,direct,PM2.5,upwind_fire_count_24h,0.252615,1500
+72,catboost,direct,PM2.5,upwind_fire_frp_24h,0.037454,1500
+72,catboost,direct,PM2.5,upwind_fire_count_72h,0.2075,1500
+72,catboost,direct,PM2.5,upwind_fire_frp_72h,0.661872,1500
+72,catboost,direct,PM2.5,fire_year_complete,0.0,1500
+72,catboost,direct,PM2.5,station_site_103,0.0,1500
+72,catboost,direct,PM2.5,station_site_105,0.0,1500
+72,catboost,direct,PM2.5,station_site_108,0.0,1500
+72,catboost,direct,PM2.5,station_site_109,0.293949,1500
+72,catboost,direct,PM2.5,station_site_113,0.0,1500
+72,catboost,direct,PM2.5,station_site_114,0.145275,1500
+72,catboost,direct,PM2.5,station_site_115,0.0,1500
+72,catboost,direct,PM2.5,station_site_117,0.0,1500
+72,catboost,direct,PM2.5,station_site_122,0.0,1500
+72,catboost,direct,PM2.5,station_site_124,0.03643,1500
+72,catboost,direct,PM2.5,station_site_125,0.231347,1500
+72,catboost,direct,PM2.5,station_site_1422,0.0,1500
